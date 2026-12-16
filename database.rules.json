@@ -1,0 +1,26 @@
+  {
+    "rules": {
+      ".read": false,
+      ".write": false,
+      "workspaces": {
+        "$workspaceUid": {
+          "collaborators": {
+            ".read": "auth != null && auth.uid === $workspaceUid",
+            "$memberUid": {
+              ".read": "auth != null && (auth.uid === $workspaceUid || auth.uid === $memberUid)",
+              ".write": "auth != null && auth.uid === $workspaceUid",
+              ".validate": "!newData.exists() || (newData.hasChildren(['email', 'addedAt']) && newData.child('email').isString() && newData.child('email').val().length <= 160 && newData.child('addedAt').isNumber())"
+            }
+          },
+          "kitchenTickets": {
+            ".read": "auth != null && (auth.uid === $workspaceUid || root.child('workspaces').child($workspaceUid).child('collaborators').child(auth.uid).exists())",
+            ".indexOn": ["status", "createdAt"],
+            "$ticketId": {
+              ".write": "auth != null && (auth.uid === $workspaceUid || root.child('workspaces').child($workspaceUid).child('collaborators').child(auth.uid).exists())",
+              ".validate": "!newData.exists() || (newData.hasChildren(['title', 'status', 'createdByUid']) && newData.child('title').isString() && newData.child('title').val().length >= 1 && newData.child('title').val().length <= 120 && (newData.child('status').val() === 'pending' || newData.child('status').val() === 'preparing' || newData.child('status').val() === 'ready' || newData.child('status').val() === 'served') && (!data.exists() ? newData.child('createdByUid').val() === auth.uid : newData.child('createdByUid').val() === data.child('createdByUid').val()) && (!newData.child('tableLabel').exists() || (newData.child('tableLabel').isString() && newData.child('tableLabel').val().length <= 40)) && (!newData.child('notes').exists() || (newData.child('notes').isString() && newData.child('notes').val().length <= 300)) && (!newData.child('tenantName').exists() || (newData.child('tenantName').isString() && newData.child('tenantName').val().length <= 120)))"
+            }
+          }
+        }
+      }
+    }
+  }

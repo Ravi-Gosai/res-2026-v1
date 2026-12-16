@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bistroWood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b4e38"/>
+      <stop offset="45%" stop-color="#533b29"/>
+      <stop offset="100%" stop-color="#332318"/>
+    </linearGradient>
+    <radialGradient id="topBun" cx="45%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#e59c4d"/>
+      <stop offset="70%" stop-color="#c47328"/>
+      <stop offset="100%" stop-color="#964f16"/>
+    </radialGradient>
+    <filter id="plateShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#140c07" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bistroWood)"/>
+  <rect x="0" y="0" width="800" height="230" fill="#e8dfd3" opacity="0.16"/>
+
+  <!-- Ceramic Plate -->
+  <g filter="url(#plateShadow)">
+    <ellipse cx="400" cy="435" rx="285" ry="96" fill="#d9d4cb"/>
+    <ellipse cx="400" cy="428" rx="250" ry="74" fill="#cbc5ba"/>
+  </g>
+
+  <!-- Crisp Fries on right -->
+  <g fill="#efc050" stroke="#c89226" stroke-width="2">
+    <rect x="520" y="340" width="16" height="84" rx="4" transform="rotate(14 528 382)"/>
+    <rect x="542" y="330" width="16" height="88" rx="4" transform="rotate(24 550 374)"/>
+    <rect x="562" y="350" width="16" height="78" rx="4" transform="rotate(34 570 389)"/>
+    <rect x="500" y="358" width="16" height="76" rx="4" transform="rotate(6 508 396)"/>
+  </g>
+
+  <!-- Mint Dip Cup on left -->
+  <ellipse cx="195" cy="410" rx="52" ry="26" fill="#5e5c58"/>
+  <ellipse cx="195" cy="406" rx="42" ry="18" fill="#5c9c48"/>
+
+  <!-- Crispy Veg Aloo Tikki Burger -->
+  <g>
+    <!-- Bottom Bun -->
+    <path d="M250,410 C250,442 530,442 530,410 L520,388 L260,388 Z" fill="#cb7d30"/>
+    <!-- Crispy Green Lettuce -->
+    <path d="M235,382 Q265,362 295,380 Q325,360 360,382 Q395,360 430,380 Q465,360 495,382 Q525,368 545,386 Q505,402 455,394 Q405,404 355,394 Q305,404 235,382 Z" fill="#5ca83d"/>
+    <!-- Golden Spiced Aloo Herb Patty -->
+    <rect x="252" y="335" width="276" height="46" rx="22" fill="#ba7129" stroke="#8f5116" stroke-width="3"/>
+    <circle cx="295" cy="355" r="4" fill="#588e37"/>
+    <circle cx="365" cy="364" r="4.5" fill="#d98929"/>
+    <circle cx="435" cy="352" r="4" fill="#588e37"/>
+    <circle cx="485" cy="362" r="3.5" fill="#e5a03c"/>
+    <!-- Melted Cheddar Cheese -->
+    <path d="M262,328 L518,328 L508,348 L455,342 L412,366 L368,340 L315,358 L275,342 Z" fill="#f7b92c"/>
+    <!-- Fresh Tomato Slice -->
+    <rect x="275" y="308" width="230" height="20" rx="9" fill="#d83f2a"/>
+    <!-- Red Onion Rings -->
+    <rect x="285" y="294" width="210" height="14" rx="7" fill="#9e3d78"/>
+    <!-- Top Lettuce -->
+    <path d="M255,288 Q295,270 335,288 Q380,268 425,288 Q475,270 522,288 L505,300 L270,300 Z" fill="#6dc24b"/>
+    <!-- Brioche Top Bun -->
+    <path d="M256,282 C256,178 524,178 524,282 Z" fill="url(#topBun)"/>
+    <!-- Sesame Seeds -->
+    <g fill="#f7e8c4">
+      <ellipse cx="330" cy="222" rx="6" ry="3" transform="rotate(-18 330 222)"/>
+      <ellipse cx="375" cy="208" rx="6" ry="3" transform="rotate(10 375 208)"/>
+      <ellipse cx="425" cy="215" rx="6" ry="3" transform="rotate(24 425 215)"/>
+      <ellipse cx="305" cy="246" rx="6" ry="3" transform="rotate(-25 305 246)"/>
+      <ellipse cx="360" cy="238" rx="6" ry="3" transform="rotate(6 360 238)"/>
+      <ellipse cx="408" cy="236" rx="6" ry="3" transform="rotate(-12 408 236)"/>
+      <ellipse cx="458" cy="242" rx="6" ry="3" transform="rotate(20 458 242)"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="cafeBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dcd6cd"/>
+      <stop offset="55%" stop-color="#c3bab0"/>
+      <stop offset="100%" stop-color="#9e958a"/>
+    </linearGradient>
+    <linearGradient id="mangoBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffc331"/>
+      <stop offset="55%" stop-color="#f59a1a"/>
+      <stop offset="100%" stop-color="#df780d"/>
+    </linearGradient>
+    <filter id="glassShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#2b241d" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#cafeBg)"/>
+  <rect x="0" y="380" width="800" height="220" fill="#7c7369"/>
+
+  <!-- Linen coaster -->
+  <polygon points="240,475 555,475 590,545 210,545" fill="#e8e2d7"/>
+
+  <!-- Mango slice garnish behind -->
+  <circle cx="565" cy="485" r="46" fill="#f7a41d"/>
+  <circle cx="565" cy="485" r="36" fill="#ffca38"/>
+
+  <!-- Tall Lassi Glass -->
+  <g filter="url(#glassShadow)">
+    <path d="M300,130 L500,130 L472,495 C470,512 452,520 400,520 C348,520 330,512 328,495 Z" fill="#ffffff" fill-opacity="0.35" stroke="#ffffff" stroke-width="4"/>
+    <path d="M312,175 L488,175 L464,484 C462,498 446,505 400,505 C354,505 338,498 336,484 Z" fill="url(#mangoBody)"/>
+    <!-- Creamy Yogurt Foam Layer -->
+    <ellipse cx="400" cy="175" rx="88" ry="20" fill="#ffe082"/>
+    <ellipse cx="400" cy="172" rx="76" ry="15" fill="#fff3c4"/>
+    <!-- Crushed pistachios & saffron strands -->
+    <circle cx="385" cy="170" r="4" fill="#639a3b"/>
+    <circle cx="405" cy="176" r="4.5" fill="#6ca842"/>
+    <circle cx="422" cy="168" r="3.5" fill="#5b9135"/>
+    <circle cx="394" cy="164" r="3" fill="#6ca842"/>
+    <line x1="392" y1="173" x2="410" y2="169" stroke="#cf321f" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="402" y1="175" x2="418" y2="177" stroke="#cf321f" stroke-width="2" stroke-linecap="round"/>
+    <!-- Glass vertical specular highlight -->
+    <path d="M332,165 L350,475" stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity="0.45"/>
+    <!-- Mint sprig -->
+    <ellipse cx="438" cy="145" rx="18" ry="9" fill="#529e3f" transform="rotate(-30 438 145)"/>
+    <ellipse cx="458" cy="154" rx="15" ry="8" fill="#64b34f" transform="rotate(15 458 154)"/>
+    <!-- Brass spoon beside glass -->
+    <path d="M535,515 L595,465" stroke="#b6914b" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

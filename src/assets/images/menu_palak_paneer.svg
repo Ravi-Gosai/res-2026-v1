@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="tableBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#584130"/>
+      <stop offset="100%" stop-color="#2c1e14"/>
+    </linearGradient>
+    <radialGradient id="spinachGravy" cx="48%" cy="45%" r="54%">
+      <stop offset="0%" stop-color="#3c7d36"/>
+      <stop offset="65%" stop-color="#2c6327"/>
+      <stop offset="100%" stop-color="#1e481a"/>
+    </radialGradient>
+    <radialGradient id="ceramicBowl" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#f2ede4"/>
+      <stop offset="100%" stop-color="#cbc2b4"/>
+    </radialGradient>
+    <filter id="bowlShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#120b07" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#tableBg)"/>
+  <g opacity="0.2" stroke="#1b110b" stroke-width="2">
+    <line x1="0" y1="120" x2="800" y2="124"/>
+    <line x1="0" y1="270" x2="800" y2="266"/>
+    <line x1="0" y1="430" x2="800" y2="434"/>
+  </g>
+
+  <!-- Garlic Naan plate on right -->
+  <g filter="url(#bowlShadow)">
+    <ellipse cx="645" cy="395" rx="140" ry="118" fill="#d9d1c5"/>
+    <path d="M540,395 C540,325 650,295 725,355 C765,388 730,475 635,478 C565,480 540,445 540,395 Z" fill="#edd8a7"/>
+    <ellipse cx="620" cy="365" rx="22" ry="12" fill="#8e5b2b" opacity="0.55"/>
+    <ellipse cx="685" cy="410" rx="26" ry="14" fill="#825023" opacity="0.5"/>
+    <ellipse cx="595" cy="430" rx="18" ry="10" fill="#8e5b2b" opacity="0.45"/>
+    <circle cx="635" cy="390" r="4" fill="#3f7c34"/>
+    <circle cx="655" cy="375" r="3.5" fill="#3f7c34"/>
+    <circle cx="615" cy="405" r="4" fill="#3f7c34"/>
+  </g>
+
+  <!-- Speckled Ceramic Bowl with Palak Paneer -->
+  <g filter="url(#bowlShadow)">
+    <circle cx="335" cy="305" r="215" fill="url(#ceramicBowl)"/>
+    <circle cx="335" cy="305" r="186" fill="url(#spinachGravy)"/>
+  </g>
+
+  <!-- Cream Swirl -->
+  <path d="M250,285 C290,225 405,235 420,305 C432,362 340,405 275,365 C235,340 245,280 305,270 C355,262 380,315 340,335" fill="none" stroke="#f9f5eb" stroke-width="9" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- Seared Golden Paneer Cubes -->
+  <g>
+    <rect x="275" y="245" width="54" height="44" rx="8" fill="#fff3d6" stroke="#d1984d" stroke-width="3" transform="rotate(-12 302 267)"/>
+    <rect x="355" y="235" width="52" height="42" rx="8" fill="#fcebc5" stroke="#ca8e43" stroke-width="3" transform="rotate(18 381 256)"/>
+    <rect x="240" y="315" width="56" height="46" rx="8" fill="#fff2d2" stroke="#c88c42" stroke-width="3" transform="rotate(8 268 338)"/>
+    <rect x="325" y="305" width="58" height="48" rx="8" fill="#fff6de" stroke="#d59d52" stroke-width="3" transform="rotate(-15 354 329)"/>
+    <rect x="395" y="325" width="50" height="42" rx="8" fill="#fae8bf" stroke="#c78b3f" stroke-width="3" transform="rotate(24 420 346)"/>
+    <rect x="305" y="375" width="50" height="40" rx="8" fill="#fff2d2" stroke="#cb9045" stroke-width="3" transform="rotate(6 330 395)"/>
+  </g>
+
+  <!-- Ginger juliennes & Kashmiri chilli -->
+  <line x1="335" y1="295" x2="365" y2="282" stroke="#f7e2a8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="342" y1="304" x2="374" y2="294" stroke="#f7e2a8" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="330" cy="310" r="4" fill="#c93c20"/>
+  <circle cx="362" cy="316" r="3.5" fill="#c93c20"/>
+</svg>

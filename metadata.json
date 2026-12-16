@@ -1,0 +1,6 @@
+{
+  "name": "RestaurantOS",
+  "description": "Restaurant Billing, Menu Management, and Printable GST Invoice POS System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
